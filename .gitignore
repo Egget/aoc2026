@@ -1,0 +1,9 @@
+# Puzzle inputs, samples, and downloaded statements
+*.txt
+problem.html
+problem.html.tmp
+
+# Emacs backups, autosaves, and lock files
+*~
+\#*\#
+.\#*
